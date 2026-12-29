@@ -1,0 +1,388 @@
+{
+    "objects": [
+        {
+            "aliases": [
+                "Calender"
+            ],
+            "objclass": "PlayerCalender",
+            "objdata": {
+                "Calenders": [
+                    {
+                        "Category": "monthly",
+                        "StartTime": "2026-12-1",
+                        "EndTime": "2026-12-31",
+                        "Name": "十二月签到",
+                        "Rewards": [
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 5,
+                                "Start": "Day1",
+                                "End": "Day15"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 10,
+                                "Start": "Day16",
+                                "End": "Day30"
+                            },
+                            {
+                                "Type": "Coin",
+                                "Number": 15,
+                                "Start": "Day31",
+                                "End": "Day31"
+                            }
+                        ]
+                    },
+                    {
+                        "Category": "monthly",
+                        "StartTime": "2027-1-1",
+                        "EndTime": "2027-1-31",
+                        "Name": "一月签到",
+                        "Rewards": [
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 5,
+                                "Start": "Day1",
+                                "End": "Day15"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 10,
+                                "Start": "Day16",
+                                "End": "Day30"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 15,
+                                "Start": "Day31",
+                                "End": "Day31"
+                            }
+                        ]
+                    },
+                    {
+                        "Category": "monthly",
+                        "StartTime": "2027-2-1",
+                        "EndTime": "2027-2-28",
+                        "Name": "二月签到",
+                        "Rewards": [
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 5,
+                                "Start": "Day1",
+                                "End": "Day15"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 10,
+                                "Start": "Day16",
+                                "End": "Day28"
+                            }
+                        ]
+                    },
+                    {
+                        "Category": "monthly",
+                        "StartTime": "2027-3-1",
+                        "EndTime": "2027-3-31",
+                        "Name": "三月签到",
+                        "Rewards": [
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 5,
+                                "Start": "Day1",
+                                "End": "Day15"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 10,
+                                "Start": "Day16",
+                                "End": "Day30"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 15,
+                                "Start": "Day31",
+                                "End": "Day31"
+                            }
+                        ]
+                    },
+                    {
+                        "Category": "monthly",
+                        "StartTime": "2027-4-1",
+                        "EndTime": "2027-4-30",
+                        "Name": "四月签到",
+                        "Rewards": [
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 5,
+                                "Start": "Day1",
+                                "End": "Day15"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 10,
+                                "Start": "Day16",
+                                "End": "Day30"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 15,
+                                "Start": "Day30",
+                                "End": "Day30"
+                            }
+                        ]
+                    },
+                    {
+                        "Category": "monthly",
+                        "StartTime": "2027-5-1",
+                        "EndTime": "2027-5-31",
+                        "Name": "五月签到",
+                        "Rewards": [
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 5,
+                                "Start": "Day1",
+                                "End": "Day15"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 10,
+                                "Start": "Day16",
+                                "End": "Day30"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 15,
+                                "Start": "Day31",
+                                "End": "Day31"
+                            }
+                        ]
+                    },
+                    {
+                        "Category": "monthly",
+                        "StartTime": "2027-6-1",
+                        "EndTime": "2027-6-30",
+                        "Name": "六月签到",
+                        "Rewards": [
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 5,
+                                "Start": "Day1",
+                                "End": "Day15"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 10,
+                                "Start": "Day16",
+                                "End": "Day30"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 15,
+                                "Start": "Day30",
+                                "End": "Day30"
+                            }
+                        ]
+                    },
+                    {
+                        "Category": "weekly",
+                        "StartTime": "2027-6-1",
+                        "EndTime": "2027-6-7",
+                        "Name": "童心未眠快乐六一",
+                        "Rewards": [
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 5,
+                                "Start": "Day1",
+                                "End": "Day6"
+                            },
+                            {
+                                "Type": "AvatarFarme",
+                                "Key": "K70",
+                                "Number": 1,
+                                "Start": "Day6",
+                                "End": "Day6"
+                            }
+                        ]
+                    },
+                    {
+                        "Category": "monthly",
+                        "StartTime": "2027-7-1",
+                        "EndTime": "2027-7-31",
+                        "Name": "七月签到",
+                        "Rewards": [
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 5,
+                                "Start": "Day1",
+                                "End": "Day15"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 10,
+                                "Start": "Day16",
+                                "End": "Day30"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 15,
+                                "Start": "Day31",
+                                "End": "Day31"
+                            }
+                        ]
+                    },
+                    {
+                        "Category": "monthly",
+                        "StartTime": "2027-8-1",
+                        "EndTime": "2027-8-31",
+                        "Name": "八月签到",
+                        "Rewards": [
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 5,
+                                "Start": "Day1",
+                                "End": "Day15"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 10,
+                                "Start": "Day16",
+                                "End": "Day30"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 15,
+                                "Start": "Day31",
+                                "End": "Day31"
+                            }
+                        ]
+                    },
+                    {
+                        "Category": "monthly",
+                        "StartTime": "2027-9-1",
+                        "EndTime": "2027-9-30",
+                        "Name": "九月签到",
+                        "Rewards": [
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 5,
+                                "Start": "Day1",
+                                "End": "Day15"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 10,
+                                "Start": "Day16",
+                                "End": "Day30"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 15,
+                                "Start": "Day31",
+                                "End": "Day31"
+                            }
+                        ]
+                    },
+                    {
+                        "Category": "monthly",
+                        "StartTime": "2027-10-1",
+                        "EndTime": "2027-10-31",
+                        "Name": "十月签到",
+                        "Rewards": [
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 5,
+                                "Start": "Day1",
+                                "End": "Day15"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 10,
+                                "Start": "Day16",
+                                "End": "Day30"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 15,
+                                "Start": "Day31",
+                                "End": "Day31"
+                            }
+                        ]
+                    },
+                    {
+                        "Category": "weekly",
+                        "StartTime": "2027-10-1",
+                        "EndTime": "2027-10-10",
+                        "Name": "国庆快乐签",
+                        "Rewards": [
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 5,
+                                "Start": "Day1",
+                                "End": "Day9"
+                            },
+                            {
+                                "Type": "AvatarFarme",
+                                "Key": "K87",
+                                "Number": 1,
+                                "Start": "Day10",
+                                "End": "Day10"
+                            }
+                        ]
+                    },
+                    {
+                        "Category": "monthly",
+                        "StartTime": "2027-11-1",
+                        "EndTime": "2027-11-30",
+                        "Name": "十一月签到",
+                        "Rewards": [
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 5,
+                                "Start": "Day1",
+                                "End": "Day15"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 10,
+                                "Start": "Day16",
+                                "End": "Day30"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 15,
+                                "Start": "Day30",
+                                "End": "Day30"
+                            }
+                        ]
+                    },
+                    {
+                        "Category": "monthly",
+                        "StartTime": "2027-12-1",
+                        "EndTime": "2027-12-31",
+                        "Name": "十二月签到",
+                        "Rewards": [
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 5,
+                                "Start": "Day1",
+                                "End": "Day15"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 10,
+                                "Start": "Day16",
+                                "End": "Day30"
+                            },
+                            {
+                                "Type": "MusicCoin",
+                                "Number": 15,
+                                "Start": "Day31",
+                                "End": "Day31"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

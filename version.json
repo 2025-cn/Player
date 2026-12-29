@@ -1,0 +1,13 @@
+{
+    "ObjType": "All",
+    "ObjClass": "MusicPlayer",
+    "Version": "10.8.0",
+    "UpdateMinVersion": "10.7.0",
+    "SnapShotVersion": "1",
+    "UpdateMinSnapshotVersion": "1",
+    "UpDateWindowCloseable": true,
+    "UseGlobalAnnouncementBoard": true,
+    "GlobalAnnouncementBoardCloseable": true,
+    "OffLineText": "未连接到互联网，请刷新或稍后再试！",
+    "OffLineWindowCloseable": true
+}
